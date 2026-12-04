@@ -1,0 +1,20 @@
+{
+  "name": "mcap_protobuf_support",
+  "package": "mcap-protobuf-support",
+  "version": "1.0.0",
+  "title": "مكتبة mcap_protobuf_support — مكتبة mcap_protobuf للغة APL للغة APL",
+  "description": "مكتبة mcap_protobuf للغة APL. كلمات عربية للغة APL تلف حزمة mcap_protobuf.",
+  "entry": "mcap_protobuf_support_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcap-protobuf-support"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcap_protobuf_support"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcap_protobuf_support"
+}
