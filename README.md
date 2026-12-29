@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mcap_protobuf_support للغة APL
 
 مكتبة mcap_protobuf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcap_protobuf`.
